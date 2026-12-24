@@ -1,5 +1,7 @@
 # ttydconnect - Secure Web Terminal Deployment
 
+![Preview of ttydconnect](docs/preview.webp)
+
 [![Deploy](https://img.shields.io/badge/deploy-script-blue)](https://github.com/Hetawk/ttydconnect/blob/master/deploy-ttyd.sh)
 
 A complete, automated deployment solution for secure ttyd web terminals with token-based authentication, SSL, and client integration.
